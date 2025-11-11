@@ -1,4 +1,8 @@
-# Anduo Wang
+# DSC180A-Methodology-4
+
+---
+
+## Anduo Wang
 
 **Email:** [anw043@ucsd.edu](mailto:anw043@ucsd.edu)
 
